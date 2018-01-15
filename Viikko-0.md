@@ -1,5 +1,3 @@
-# Viikko 1
-
 ## 1. HTML ja CSS
 Done
 
